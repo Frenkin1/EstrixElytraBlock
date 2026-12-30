@@ -1,0 +1,15 @@
+settings:
+  block-on-rain: true # Блокировка элитров в дождь
+  block-on-thunder: true # Блокировка элитров в грозу
+  ignore-dry-biomes: true # Игнор грязных биомов
+  use-actionbar: true # Включить аукшион-бар
+  message-cooldown-ms: 1500 # Задержка сообщений
+  disabled-worlds: # Выключенные миры
+    - "world_nether"
+    - "world_the_end"
+
+messages:
+  flight-blocked: "&#FF4E50[!] &fПолёты на элитрах запрещены во время &#4FACFEдождя &fи &#8E2DE2грозы&f!"
+  reloaded: "&#00F260[✔] &fКонфигурация плагина перезагружена."
+  no-permission: "&#FF416C[✖] &fУ вас нет прав."
+  usage: "&#FFA500[?] &fИспользуйте: &#4FACFE/estrixelytrablock reload"

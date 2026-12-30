@@ -1,0 +1,19 @@
+name: EstrixElytraBlock
+version: '1.0'
+main: dev.estrixElytraBlock.EstrixElytraBlock
+api-version: '1.21'
+author: Frenkin
+website: estrixmine.su
+description: Плагин на блокировку элитров в дождь или грозу.
+commands:
+  estrixelytrablock:
+    description: Основная команда
+    usage: /estrixelytrablock reload
+
+permissions:
+  estrixblockelytra.bypess:
+    description: Обход ограничений
+    default: op
+  estrixblockelytra.admin:
+    description: Основные права
+    default: op
